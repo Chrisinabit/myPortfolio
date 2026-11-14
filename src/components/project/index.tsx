@@ -52,7 +52,7 @@ const Project =()=> {
                         <h3 className="mb-4 text-dark-blue font-semibold text-xl">Womenscores Football App</h3>
                         <p className="text-light-gray mb-6 leading-relaxed">Website to see all live scores and fixtures from womens's football leagues around the world.</p>
                         <br />
-                        <br/>
+                        <br />
                         <div className="flex flex-wrap gap-2 mb-6">
                             <span className="bg-warm-orange text-white px-3 py-1 rounded-full text-sm font-medium">React</span>
                             <span className="bg-warm-orange text-white px-3 py-1 rounded-full text-sm font-medium">Tailwind</span>
