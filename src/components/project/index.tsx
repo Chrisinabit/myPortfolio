@@ -59,7 +59,7 @@ const Project =()=> {
                             <span className="bg-warm-orange text-white px-3 py-1 rounded-full text-sm font-medium">PostgreSQL</span>
                         </div>
                         <div className="flex space-x-4">
-                            <a href="https://womenscores.netlify.app/" className="text-warm-orange font-medium hover:text-light-orange transition-colors duration-300">Live Demo</a>
+                            <a href="https://womenlivescores.com/" className="text-warm-orange font-medium hover:text-light-orange transition-colors duration-300">Live Demo</a>
                             <a href="https://github.com/Chrisinabit/womenscores" className="text-warm-orange font-medium hover:text-light-orange transition-colors duration-300">GitHub</a>
                         </div>
                     </div>
